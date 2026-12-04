@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        .menu-container {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .food-card {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+            box-sizing: border-box;
+            flex: 1 1 200px;
+            max-width: 250px;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .food-card h2 {
+            color: darkred;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            background-color: darkred;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+
+        @media (max-width: 600px) {
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu-container">
+
+        <div class="food-card">
+            <img src="https://placehold.co/250x150?text=Pizza"
+                 alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Delicious cheese pizza.</p>
+            <p class="price">₹250</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://placehold.co/250x150?text=Burger"
+                 alt="Burger">
+            <h2>Burger</h2>
+            <p>Fresh vegetable burger.</p>
+            <p class="price">₹120</p>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://placehold.co/250x150?text=Pasta"
+                 alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Creamy white sauce pasta.</p>
+            <p class="price">₹180</p>
+            <button>Order Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
