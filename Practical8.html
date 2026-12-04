@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to Your Academic Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Welcome, Student!</p>
+            <button onclick="alert('Welcome to Student Portal!')">
+                View Dashboard
+            </button>
+        </section>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Name: Student Name</p>
+            <p>Course: B.E. Computer Science</p>
+            <p>Semester: First</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+            <ul>
+                <li>Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Mathematics</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Form</h2>
+
+            <form onsubmit="showMessage(event)">
+                <label>Name:</label>
+                <input type="text" required>
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" required>
+                <br><br>
+
+                <label>Message:</label>
+                <textarea required></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="feedback"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 College Student Portal</p>
+    </footer>
+
+    <script>
+        function showMessage(event) {
+            event.preventDefault();
+            document.getElementById("feedback").innerHTML =
+                "Your message has been submitted successfully!";
+        }
+    </script>
+
+</body>
+</html>
