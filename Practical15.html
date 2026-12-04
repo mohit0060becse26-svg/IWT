@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            border: 2px solid blue;
+            outline: none;
+            background-color: #eaf3ff;
+        }
+
+        /* Pseudo-class :first-child */
+        li:first-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class :nth-child */
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        /* Pseudo-element ::before */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-element ::first-letter */
+        p::first-letter {
+            font-size: 30px;
+            color: darkred;
+            font-weight: bold;
+        }
+
+        .container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: navy;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Classes and Elements</h1>
+
+    <div class="container">
+
+        <h2>Interactive Button</h2>
+        <button>Hover Over Me</button>
+
+        <h2>Student Details</h2>
+        <p>Welcome to our student information webpage.</p>
+
+        <h2>Student Courses</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+        </ul>
+
+        <h2>Contact Form</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
