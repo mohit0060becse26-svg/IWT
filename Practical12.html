@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Design</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            height: 350px;
+            padding: 20px;
+            margin: 10px;
+            border: 2px solid #333;
+            border-radius: 10px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://placehold.co/250x150?text=Laptop"
+                 alt="Laptop">
+            <h2>Laptop</h2>
+            <p>High-performance laptop.</p>
+            <p class="price">₹55,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/250x150?text=Mobile"
+                 alt="Mobile">
+            <h2>Mobile</h2>
+            <p>Latest smartphone.</p>
+            <p class="price">₹25,000</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/250x150?text=Headphones"
+                 alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Wireless headphones.</p>
+            <p class="price">₹2,000</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
