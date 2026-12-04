@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive College Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            min-height: 20vh;
+        }
+
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+        }
+
+        .content {
+            background-color: white;
+            padding: 25px;
+            flex: 2;
+            border-radius: 8px;
+        }
+
+        .sidebar {
+            background-color: lightblue;
+            padding: 25px;
+            flex: 1;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Tablet Screen */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            nav {
+                flex-wrap: wrap;
+            }
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 480px) {
+            header {
+                padding: 1rem;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container {
+                width: 95%;
+            }
+
+            .content, .sidebar {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Welcome to Our College Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <main class="content" id="home">
+            <h2>Welcome Students</h2>
+            <p>
+                Our college provides quality education,
+                modern facilities and career opportunities.
+            </p>
+
+            <h2 id="courses">Our Courses</h2>
+            <ul>
+                <li>Computer Science</li>
+                <li>Mechanical Engineering</li>
+                <li>Civil Engineering</li>
+            </ul>
+        </main>
+
+        <aside class="sidebar" id="about">
+            <h2>Latest Updates</h2>
+            <p>Admissions Open</p>
+            <p>Upcoming Events</p>
+            <p>Examination Notices</p>
+        </aside>
+
+    </div>
+
+    <footer id="contact">
+        <p>Contact: info@example.com</p>
+        <p>&copy; 2026 College Website</p>
+    </footer>
+
+</body>
+</html>
