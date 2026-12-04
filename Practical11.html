@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #heading {
+            text-align: center;
+            color: navy;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: auto;
+            width: 60%;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            color: darkgreen;
+            font-size: 16px;
+        }
+
+        /* Specificity Example */
+        p {
+            color: red;
+        }
+
+        #special {
+            color: purple;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Student Profile</h1>
+
+    <div class="profile">
+
+        <h2>Personal Information</h2>
+
+        <p>Name: Student Name</p>
+        <p>Course: B.E. Computer Science</p>
+        <p>Semester: First</p>
+
+        <p id="special">Welcome to my student profile!</p>
+
+        <h3>Contact Information</h3>
+
+        <form>
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email">
+            <br><br>
+
+            <label>Phone:</label>
+            <input type="text" placeholder="Enter phone">
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+
+</body>
+</html>
